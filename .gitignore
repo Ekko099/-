@@ -1,0 +1,12 @@
+/.clawhub/
+/.openclaw/
+/memory/
+/skills/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+.DS_Store
+.env
+venv/
+.venv/
